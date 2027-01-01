@@ -17,4 +17,4 @@ install -m 644 src/app.py src/core.py src/quote_pdf.py src/style.css "$stage/usr
 
 version=$(sed -n 's/^Version: //p' packaging/control)
 mkdir -p dist
-dpkg-deb --root-owner-group --build "$stage" "dist/taller-3d_${version}_all.deb"
+dpkg-deb --root-owner-group --build "$stage" "dist/localprintcalc_${version}_all.deb"

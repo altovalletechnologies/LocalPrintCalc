@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Taller 3D
+Name=LocalPrintCalc
 Comment=Calculadora de precios y presupuestos de impresión FDM
 Exec=taller-3d
 Icon=ar.taller3d.Presupuestos

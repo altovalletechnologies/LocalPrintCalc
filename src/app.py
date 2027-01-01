@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""Taller 3D, aplicación GTK para presupuestar impresiones FDM."""
+"""LocalPrintCalc, aplicación GTK para presupuestar impresiones FDM."""
 import base64
 import copy
 from datetime import date
@@ -96,7 +96,7 @@ def read_logo(path):
 
 class Window(Adw.ApplicationWindow):
     def __init__(self, app):
-        super().__init__(application=app, title='Taller 3D', default_width=1210, default_height=855)
+        super().__init__(application=app, title='LocalPrintCalc', default_width=1210, default_height=855)
         self.set_size_request(825, 570)
         self.store = Store(Path(GLib.get_user_data_dir()) / 'taller-3d' / 'taller.sqlite3')
         self.entries = {}
@@ -112,7 +112,7 @@ class Window(Adw.ApplicationWindow):
         shell = Adw.ToolbarView()
         shell.add_css_class('taller-shell')
         header = Adw.HeaderBar()
-        header.set_title_widget(Adw.WindowTitle(title='Taller 3D', subtitle='Presupuestos de impresión FDM'))
+        header.set_title_widget(Adw.WindowTitle(title='LocalPrintCalc', subtitle='Presupuestos de impresión FDM'))
         style = self.store.list('settings').get('theme', 'Sistema')
         themes = dropdown(['Sistema', 'Claro', 'Oscuro'], 'Tema de la aplicación')
         themes.set_hexpand(False)
@@ -128,7 +128,7 @@ class Window(Adw.ApplicationWindow):
         self.overlay.set_child(work)
         shell.set_content(self.overlay)
         sidebar = box(css='sidebar')
-        sidebar.append(label('Taller 3D', 'brand'))
+        sidebar.append(label('LocalPrintCalc', 'brand'))
         sidebar.append(Gtk.Separator())
         work.append(sidebar)
         work.append(Gtk.Separator(orientation=Gtk.Orientation.VERTICAL))
@@ -956,7 +956,7 @@ class Window(Adw.ApplicationWindow):
 class Application(Adw.Application):
     def __init__(self):
         super().__init__(application_id=APP_ID)
-        GLib.set_application_name('Taller 3D')
+        GLib.set_application_name('LocalPrintCalc')
 
     def do_activate(self):
         window = self.get_active_window()

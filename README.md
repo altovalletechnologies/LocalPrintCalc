@@ -1,4 +1,4 @@
-# LocalPrintCalc · Taller 3D
+# LocalPrintCalc
 
 Aplicación de escritorio para cotizar impresiones 3D FDM en pesos argentinos. Funciona sin conexión y guarda los datos en SQLite en la computadora.
 
@@ -23,10 +23,10 @@ sudo apt install python3 python3-gi python3-cairo gir1.2-gdkpixbuf-2.0 gir1.2-gt
 
 ```sh
 ./build-deb.sh
-sudo apt install ./dist/taller-3d_1.1.0_all.deb
+sudo apt install ./dist/localprintcalc_1.1.1_all.deb
 ```
 
-Buscá **Taller 3D** en el menú de aplicaciones o ejecutá `taller-3d` en una terminal.
+Buscá **LocalPrintCalc** en el menú de aplicaciones o ejecutá `taller-3d` en una terminal.
 
 ## Datos locales
 
