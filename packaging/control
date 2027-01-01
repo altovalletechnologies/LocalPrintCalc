@@ -1,10 +1,10 @@
 Package: taller-3d
-Version: 1.1.1
+Version: 1.2.0~beta1
 Section: utils
 Priority: optional
-Architecture: all
+Architecture: any
 Maintainer: LocalPrintCalc
-Depends: python3, python3-gi, python3-cairo, gir1.2-gdkpixbuf-2.0, gir1.2-gtk-4.0 (>= 4.10), gir1.2-adw-1 (>= 1.5), fonts-dejavu-core
+Depends: libgtk-4-1 (>= 4.18), libadwaita-1-0 (>= 1.5), libgdk-pixbuf-2.0-0, libcairo2 (>= 1.16), libglib2.0-0t64, libsqlite3-0, libc6 (>= 2.38), libgcc-s1, fonts-dejavu-core
 Description: Calculadora de precios para impresión 3D FDM
  Presupuesta trabajos en pesos argentinos, importa estimaciones de OrcaSlicer
  y exporta presupuestos en PDF. Guarda los datos localmente.

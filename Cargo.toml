@@ -1,0 +1,25 @@
+[package]
+name = "localprintcalc"
+version = "1.2.0-beta.1"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+adw = { package = "libadwaita", version = "0.8", features = ["v1_5"] }
+base64 = "0.22"
+cairo-rs = { version = "0.21", features = ["pdf", "png", "v1_16"] }
+gtk = { package = "gtk4", version = "0.10", features = ["v4_10"] }
+regex = "1"
+rusqlite = "0.37"
+rust_decimal = { version = "1", default-features = false, features = ["std"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision"] }
+zip = { version = "4", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+strip = "symbols"

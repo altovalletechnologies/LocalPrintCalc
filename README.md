@@ -37,16 +37,14 @@ Probado en **Ubuntu 26.04.1 LTS**.
 
 ## Código y compilación
 
-La interfaz usa **Python, GTK 4 y libadwaita**. Los datos se guardan en **SQLite** y los PDF se generan con **Cairo**.
+La interfaz usa **Rust, GTK 4 y libadwaita**. Los datos se guardan en **SQLite** y los PDF se generan con **Cairo**.
 
 ```sh
-git clone https://github.com/altovalletechnologies/LocalPrintCalc.git
-cd LocalPrintCalc
-sudo apt install python3 python3-gi python3-cairo gir1.2-gdkpixbuf-2.0 gir1.2-gtk-4.0 gir1.2-adw-1 fonts-dejavu-core
-/usr/bin/python3 src/app.py
+sudo apt install cargo rustc build-essential pkg-config libgtk-4-dev libadwaita-1-dev libcairo2-dev libsqlite3-dev
+cargo run --locked --release
 ```
 
-Para generar tu propio instalador, ejecutá `./build-deb.sh`. El paquete queda en `dist/`.
+Para generar un instalador, ejecutá `./build-deb.sh`. El paquete queda en `dist/` y corresponde a la arquitectura de la máquina donde lo compilaste.
 
 <details>
 <summary>¿Dónde se guardan mis datos?</summary>

@@ -2,7 +2,7 @@
 Type=Application
 Name=LocalPrintCalc
 Comment=Calculadora de precios y presupuestos de impresión FDM
-Exec=taller-3d
+Exec=localprintcalc
 Icon=ar.taller3d.Presupuestos
 Terminal=false
 Categories=Utility;Calculator;
