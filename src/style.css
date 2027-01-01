@@ -1,0 +1,40 @@
+window {
+  --taller-teal: #116b58;
+  --taller-on-teal: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  window { --taller-teal: #1c765f; }
+}
+headerbar { box-shadow: none; }
+.workspace { padding: 26px 26px 34px; }
+.sidebar { padding: 14px; min-width: 175px; }
+.sidebar button { padding: 10px 12px; }
+.brand { font-weight: 800; font-size: 20px; }
+.hero-title { font-size: 31px; font-weight: 800; }
+.section-title { font-size: 17px; font-weight: 750; }
+.panel { padding: 17px; border-radius: 14px; }
+.field-label { font-weight: 550; font-size: 12px; }
+.summary-total {
+  background: var(--taller-teal);
+  color: var(--taller-on-teal);
+  border-radius: 13px;
+  padding: 17px;
+}
+.total-number { font-size: 29px; font-weight: 800; }
+.line-item { padding: 4px 0; }
+.caption { font-size: 12px; }
+.archive-item { padding: 12px 14px; }
+.form-column, .summary-column { padding: 1px 8px 8px 1px; }
+.sidebar { min-width: 162px; background-color: alpha(var(--view-fg-color), 0.025); }
+.sidebar .nav-selected { background: var(--taller-teal); color: var(--taller-on-teal); }
+button.suggested-action {
+  background: var(--taller-teal);
+  color: var(--taller-on-teal);
+}
+button.suggested-action:hover { background: alpha(var(--taller-teal), 0.86); }
+.taller-shell { background-color: var(--window-bg-color); color: var(--window-fg-color); }
+.pdf-preview {
+  background-color: alpha(var(--view-fg-color), 0.04);
+  border-radius: 10px;
+  padding: 8px;
+}

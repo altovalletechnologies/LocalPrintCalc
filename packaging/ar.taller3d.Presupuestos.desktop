@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Taller 3D
+Comment=Calculadora de precios y presupuestos de impresión FDM
+Exec=taller-3d
+Icon=ar.taller3d.Presupuestos
+Terminal=false
+Categories=Utility;Calculator;
+Keywords=Impresión;3D;OrcaSlicer;Filamento;Presupuesto;
+StartupNotify=true
+StartupWMClass=ar.taller3d.Presupuestos
