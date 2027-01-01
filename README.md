@@ -4,7 +4,7 @@
 
 **Calculá cuánto te cuesta imprimir una pieza y entregá un presupuesto con tu marca.** LocalPrintCalc es una app de escritorio para Ubuntu pensada para quienes cotizan trabajos de impresión 3D con filamento (FDM). Funciona sin conexión, calcula en pesos argentinos y guarda tus datos en tu computadora.
 
-**[Descargar para Ubuntu (.deb)](https://github.com/altovalletechnologies/LocalPrintCalc/releases/latest)** · **[Ver presupuesto de ejemplo](docs/ejemplo-presupuesto.pdf)** · **[Reportar un problema](https://github.com/altovalletechnologies/LocalPrintCalc/issues/new)**
+**[Descargar para Ubuntu (.deb)](https://github.com/altovalletechnologies/LocalPrintCalc/releases/latest)** · **[Ver presupuesto de ejemplo](docs/ejemplo-presupuesto.pdf)** · **[Sugerir una mejora o reportar un error](https://github.com/altovalletechnologies/LocalPrintCalc/issues/new)**
 
 ## De la pieza al presupuesto
 
@@ -57,6 +57,11 @@ La base de datos está en `~/.local/share/taller-3d/taller.sqlite3` o, si config
 
 ## Participá
 
-Si encontrás un error, [abrí un issue](https://github.com/altovalletechnologies/LocalPrintCalc/issues/new) con tu versión de Ubuntu, la versión de LocalPrintCalc y los pasos para reproducirlo. Las mejoras al código y a la documentación son bienvenidas.
+¿Tenés una recomendación, una idea de mejora o encontraste un error? [Abrí un issue en GitHub](https://github.com/altovalletechnologies/LocalPrintCalc/issues/new) para contarnos.
+
+- **Ideas y sugerencias.** Contanos qué te gustaría mejorar y cómo te ayudaría al usar la app.
+- **Reportes de errores.** Incluí tu versión de Ubuntu, la versión de LocalPrintCalc y los pasos para reproducir el problema.
+
+El equipo de **Alto Valle Technologies** revisa los issues y se encarga del mantenimiento y de implementar los cambios en el código del proyecto.
 
 Publicado por **Alto Valle Technologies** bajo la [licencia MIT](LICENSE).
